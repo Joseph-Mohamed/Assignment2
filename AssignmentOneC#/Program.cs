@@ -117,7 +117,7 @@ namespace AssignmentOne
         }
 
 
-        //Q6
+        //Q6!
         static Queue<int>? ReverseFirstKElements(Queue<int> queue, int k)
         {
             if (queue == null || k <= 0 || k > queue.Count)
@@ -149,6 +149,7 @@ namespace AssignmentOne
 
             return queue;
         }
+
 
         static void Main(string[] args)
         {
