@@ -6,7 +6,7 @@ namespace AssignmentOne
 {
     internal class Program
     {
-        //task
+        //task!
         #region SumArrList
         public static int SumArrList(ArrayList arrayList)
         {
@@ -35,6 +35,7 @@ namespace AssignmentOne
             return sum;
         }
         #endregion
+
 
         //Q2
         static void ReverseQueue<T>(Queue<T> queue)
