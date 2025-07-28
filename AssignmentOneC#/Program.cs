@@ -231,7 +231,7 @@ namespace AssignmentOne
 
 
 
-            //Q5
+            //Q5!
             #region 5-Create a function that pushes a series of integers onto a stack. Then, search for a target integer in the stack. If the target is found, print a message indicating that the target was found how many elements were checked before finding the target (“Target was found successfully and the count = 5”). If the target is not found, print a message indicating that the target was not found(“Target was not found”).Note : take the target as input from the user
 
             //Stack<int> stack = new Stack<int>();
