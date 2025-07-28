@@ -56,7 +56,7 @@ namespace AssignmentOne
         }
 
 
-        //Q3
+        //Q3!
         static bool IsBalanced(string input)
         {
             Stack<char> stack = new Stack<char>();
@@ -90,6 +90,7 @@ namespace AssignmentOne
             
             return stack.Count == 0;
         }
+
 
         //Q5
         static void SearchInStack(Stack<int> stack, int target)
