@@ -150,7 +150,7 @@ namespace AssignmentOne
         static void Main(string[] args)
         {
 
-            //task
+            //task!
             #region 0-Create an ArrayList and add the following prices: 100, 200, 150
             // Create a List<int> and add the same prices: 100, 200, 150
             //Print both collections
