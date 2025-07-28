@@ -202,7 +202,7 @@ namespace AssignmentOne
             #endregion
 
 
-            //Q3
+            //Q3!
             #region 3-Given a Stack, implement a function to check if a string of parentheses is balanced using a stack.
             //string input = "[()]{}"; 
             //bool result = IsBalanced(input);
