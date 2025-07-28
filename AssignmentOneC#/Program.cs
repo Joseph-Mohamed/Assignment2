@@ -92,7 +92,7 @@ namespace AssignmentOne
         }
 
 
-        //Q5
+        //Q5!
         static void SearchInStack(Stack<int> stack, int target)
         {
             int count = 0;
@@ -115,6 +115,7 @@ namespace AssignmentOne
                 Console.WriteLine("Target was not found");
             }
         }
+
 
         //Q6
         static Queue<int>? ReverseFirstKElements(Queue<int> queue, int k)
