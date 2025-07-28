@@ -286,7 +286,7 @@ namespace AssignmentOne
 
 
 
-            //Q7
+            //Q7!
             #region 7-Given an array of integers, check if the array contains any duplicates.
             //List<int> numbers = new List<int> { 1, 2, 3, 4, 5, 1 };
             //HashSet<int> uniqueNumbers = new HashSet<int>();
