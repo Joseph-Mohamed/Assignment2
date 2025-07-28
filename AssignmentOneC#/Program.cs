@@ -37,7 +37,7 @@ namespace AssignmentOne
         #endregion
 
 
-        //Q2
+        //Q2!
         static void ReverseQueue<T>(Queue<T> queue)
         {
             Stack<T> stack = new Stack<T>();
@@ -54,6 +54,7 @@ namespace AssignmentOne
                 queue.Enqueue(stack.Pop());
             }
         }
+
 
         //Q3
         static bool IsBalanced(string input)
